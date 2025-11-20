@@ -1,0 +1,20 @@
+{
+  "name": "@kryll/sandbox",
+  "private": true,
+  "version": "0.0.1",
+  "description": "",
+  "main": "src/index.ts",
+  "author": "davidroberts@gmail.com",
+  "license": "ISC",
+  "dependencies": {
+    "@kryll/monome": "0.0.1",
+    "@kryll/osc": "0.0.1",
+    "@kryll/midi": "0.0.1",
+    "@kryll/utils": "0.0.1"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "watch": "tsx watch src/index.ts"
+  },
+  "type": "module"
+}

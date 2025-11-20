@@ -1,0 +1,13 @@
+{
+  "name": "kryll",
+  "version": "0.0.1",
+  "description": "Node.js Toolkit for Algorithmic Audio",
+  "author": "davidroberts@gmail.com",
+  "license": "ISC",
+  "devDependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "type": "module",
+  "workspaces": ["packages/*"]
+}

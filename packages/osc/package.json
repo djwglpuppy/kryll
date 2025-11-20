@@ -1,0 +1,26 @@
+{
+  "name": "@kryll/osc",
+  "version": "0.0.1",
+  "description": "Kryll OSC utilities for Node and TypeScript",
+  "author": "davidroberts@gmail.com",
+  "license": "ISC",
+  "private": false,
+  "type": "module",
+
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+
+  "exports": {
+    ".": {
+      "import": "./src/index.ts",
+      "types": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "node-osc": "^9.1.7"
+  },
+  "devDependencies": {
+    "@types/node-osc": "^9.1.0"
+  }
+}
+

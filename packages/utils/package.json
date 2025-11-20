@@ -1,0 +1,19 @@
+{
+  "name": "@kryll/utils",
+  "version": "0.0.1",
+  "description": "Various utilities for Node and TypeScript",
+  "author": "davidroberts@gmail.com",
+  "license": "ISC",
+  "private": false,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "import": "./src/index.ts",
+      "types": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+  }
+}

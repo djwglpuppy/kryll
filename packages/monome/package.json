@@ -1,0 +1,24 @@
+{
+  "name": "@kryll/monome",
+  "version": "0.0.1",
+  "description": "Monome grid utilities for Node and TypeScript",
+  "author": "davidroberts@gmail.com",
+  "license": "ISC",
+  "private": false,
+  "type": "module",
+
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+
+  "exports": {
+    ".": {
+      "import": "./src/index.ts",
+      "types": "./src/index.ts"
+    }
+  },
+
+  "dependencies": {
+    "serialosc": "^1.0.0"
+  }
+}
+
