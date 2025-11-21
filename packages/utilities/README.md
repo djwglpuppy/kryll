@@ -1,4 +1,4 @@
-# @kryll/utils
+# @kryll/utilities
 
 Utility functions for generative and random processes.
 Designed for music tools, pattern generation, time based sequencing, and general creative coding.
@@ -6,7 +6,7 @@ Designed for music tools, pattern generation, time based sequencing, and general
 Import:
 
 ```ts
-import * as U from "@kryll/utils";
+import * as U from "@kryll/utilities";
 ```
 
 This package contains:

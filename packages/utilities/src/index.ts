@@ -280,4 +280,44 @@ function rotatePattern(pattern: number[], rotation: number): number[] {
   return pattern.slice(rot).concat(pattern.slice(0, rot));
 }
 
+export function mapRange(
+  inMin: number,
+  inMax: number,
+  outMin: number,
+  outMax: number
+) {
+  const inRange = inMax - inMin;
+  const outRange = outMax - outMin;
 
+  return (value: number) => {
+    // normalize input to 0..1
+    let t = (value - inMin) / inRange;
+
+    // clamp t
+    if (t < 0) t = 0;
+    if (t > 1) t = 1;
+
+    // scale to output range
+    return outMin + t * outRange;
+  };
+}
+
+export function fill<T = number>(arrayLength: number, fillWith?: T): T[] {
+  return Array.from({ length: arrayLength }, (_, i) =>
+    fillWith === undefined ? (i as unknown as T) : fillWith
+  );
+}
+// utils/every.ts
+
+const everyState: Record<string, number> = {}
+
+export function every(key: string, pattern: (number | boolean)[]) {
+  const len = pattern.length
+  if (!everyState[key]) everyState[key] = 0
+
+  const i = everyState[key] % len
+  const fire = Boolean(pattern[i])
+
+  everyState[key]++
+  return fire
+}

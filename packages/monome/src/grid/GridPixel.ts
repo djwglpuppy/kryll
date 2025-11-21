@@ -6,7 +6,7 @@ interface PixelTouchEvent {
     (this: GridPixel, cell: [x: number, y: number]): void
 }
 
-export interface PixelProps {
+export interface GridPixelProps {
     defaultLevel: number;
     touchStart: PixelTouchEvent | null,
     touchEnd: PixelTouchEvent | null;
@@ -22,14 +22,14 @@ export class GridPixel {
     private _level: number = 0;
     private _state: State = 'OFF';
     state: Record<string, any> = {};
-    props: PixelProps = {
+    props: GridPixelProps = {
         defaultLevel: 15,
         touchEnd: null,
         touchStart: null
     };
-    constructor(grid: Grid, pos: [x: number, y: number], props?: Partial<PixelProps>) {
+    constructor(grid: Grid, pos: [x: number, y: number], props?: Partial<GridPixelProps>) {
         this.grid = grid;
-        this.device = grid.device;
+        this.device = grid.device as GridDevice;
         this.pos = pos;
         Object.assign(this.props, props);
         if (this.props.touchEnd !== null || this.props.touchStart !== null) {
